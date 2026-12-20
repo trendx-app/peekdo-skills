@@ -1,0 +1,19 @@
+{
+  "name": "peekdo",
+  "version": "1.0.0",
+  "description": "Your Peekdo to-do list: see today's tasks and habits, add, check off and plan tasks in four boxes by urgency and importance.",
+  "author": {
+    "name": "TrendX",
+    "url": "https://trendx-company.vercel.app/peekdo"
+  },
+  "homepage": "https://trendx-company.vercel.app/peekdo",
+  "repository": "https://github.com/trendx-app/peekdo-skills",
+  "license": "MIT",
+  "keywords": [
+    "to-do",
+    "tasks",
+    "eisenhower matrix",
+    "habits",
+    "productivity"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "peekdo": {
+      "type": "http",
+      "url": "https://trendx-company.vercel.app/peekdo/mcp"
+    }
+  }
+}

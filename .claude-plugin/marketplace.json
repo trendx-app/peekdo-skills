@@ -1,0 +1,17 @@
+{
+  "name": "peekdo-skills",
+  "owner": {
+    "name": "TrendX",
+    "url": "https://trendx-company.vercel.app/peekdo"
+  },
+  "metadata": {
+    "description": "Peekdo to-do list skill and MCP connector."
+  },
+  "plugins": [
+    {
+      "name": "peekdo",
+      "source": "./",
+      "description": "Peekdo to-do list skill and MCP connector."
+    }
+  ]
+}
